@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# 百度爬虫
+User-agent: Baiduspider
+Allow: /
+
+# 搜狗爬虫
+User-agent: Sogou web spider
+Allow: /
+
+# 360爬虫
+User-agent: 360Spider
+Allow: /
+
+# Sitemap
+Sitemap: https://incomparable-sunshine-4d45a9.netlify.app/sitemap.xml
+
